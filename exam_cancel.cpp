@@ -27,3 +27,4 @@ void cancelExam(const TeacherAccount& t) {
     sendSimulatedSMS(msg);
     cout << "\n  [OK] Exam cancelled. The date and room are free again.\n";
 }
+s
