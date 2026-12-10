@@ -1,3 +1,4 @@
+// student.h - Student module declarations (Member 2)
 #ifndef STUDENT_H
 #define STUDENT_H
 
