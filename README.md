@@ -1,6 +1,6 @@
 # Academic Exam Routine Management System
 
-**Metropolitan University · Department of CSE · Batch 64 · Section B** **Group: Four Modules**
+**Metropolitan University · Department of CSE · Batch 64 · Section B** 
 
 A modular **C++11 console application** for managing university exam routines. It uses file-based storage, checks for batch and room conflicts, and publishes results. Four modules (Teacher, Student, Exam, Result) share the same examination records.
 
@@ -8,6 +8,7 @@ A modular **C++11 console application** for managing university exam routines. I
 
 ## Why this project?
 
+This project started after we had a disagreement with our classmates about exam dates and times. We wanted one place where the routine is saved, checked for clashes, and shown to everyone, so nobody has to argue about it again.
 A small scheduling mistake can affect an entire batch. This system addresses four common problems:
 
 | Problem                   | How the system helps                                          |
